@@ -26,6 +26,12 @@ The backend uses **Google Sheets** for real-time data storage and retrieval, eli
   Google Sheets integration ensures that any updates appear without manual refresh.
 
 ---
+<img width="1920" height="1080" alt="Screenshot (74)" src="https://github.com/user-attachments/assets/871a12ac-3d42-4aff-8578-11366462ad84" />
+
+<img width="1920" height="1080" alt="Screenshot (75)" src="https://github.com/user-attachments/assets/d86c0909-a731-4bc2-98c4-89ec961f3d98" />
+
+<img width="1920" height="1080" alt="Screenshot (76)" src="https://github.com/user-attachments/assets/2062681f-dfd3-4d9e-bcaf-bb0de027a91a" />
+
 
 ## 🛠 Tech Stack
 
